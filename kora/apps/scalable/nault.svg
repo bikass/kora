@@ -1,0 +1,10 @@
+<svg clip-rule="evenodd" fill-rule="evenodd" stroke-linejoin="round" stroke-miterlimit="2" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+ <!-- Nault, a wallet for Nano (XNO) -->
+ <linearGradient id="a" x2="1" gradientTransform="matrix(0 -43.336 43.336 0 24 45.668)" gradientUnits="userSpaceOnUse">
+  <stop stop-color="#2f6fc4" offset="0"/>
+  <stop stop-color="#62a4f0" offset="1"/>
+ </linearGradient>
+ <path d="m39.44 45.668h-30.88c-3.438 0-6.228-2.79-6.228-6.228v-30.88c0-3.438 2.79-6.228 6.228-6.228h30.88c3.438 0 6.228 2.79 6.228 6.228v30.88c0 3.438-2.79 6.228-6.228 6.228z" fill="url(#a)"/>
+ <path d="M 21.0341,13.3107 A 3.6489 3.6489 0 0 0 26.9659,13.3107 A 5.5352 5.5352 0 1 1 34.6893,21.0341 A 3.6489 3.6489 0 0 0 34.6893,26.9659 A 5.5352 5.5352 0 1 1 28.2404,26.9659 A 3.6489 3.6489 0 0 0 28.2404,21.0341 A 5.5352 5.5352 0 0 1 26.9659,19.7596 A 3.6489 3.6489 0 0 0 21.0341,19.7596 A 5.5352 5.5352 0 1 1 21.0341,13.3107 Z" fill="#fff" fill-rule="nonzero"/>
+ <circle cx="16.5352" cy="31.4648" r="5.5352" fill="#fff" fill-opacity=".6"/>
+</svg>
